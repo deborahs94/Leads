@@ -86,13 +86,13 @@ main{padding-bottom:90px}
 </style>
 </head>
 <body>
-<div class="bf" id="bf"><b>BLACK FRIDAY</b><small>Présentiel + machine · E-learning + visio</small></div>
+<div class="bf" id="bf"><b>1 SEULE PLACE</b><small>Présentiel + machine · jusqu'au 31 décembre</small></div>
 <div class="top"></div>
 <div class="ht">
 <div class="k">Formation lipocavitation et radiofréquence</div>
 <h1>Une journée avec moi, <em>et tu sais vraiment faire.</em></h1>
 <div class="stars"><b>★★★★★</b> <span class="n-avis">141</span> avis Google · Certifiée Qualiopi · Formatrice depuis 2018</div>
-<div class="offre" id="offre">2 places en présentiel · jusqu'au 31 décembre</div>
+<div class="offre" id="offre">Dernière place en présentiel · jusqu'au 31 décembre</div>
 <a class="go" href="#go">Recevoir le programme et les dates</a>
 </div>
 
@@ -149,10 +149,10 @@ main{padding-bottom:90px}
 </section>
 
 <section id="offres">
-<div class="lab">Black Friday</div>
-<h2>Deux formules, <em>à prix spécial.</em></h2>
-<details class="q of2"><summary><span class="tag">2 places</span><b>Présentiel + machine</b></summary><p><strong>1 590 € au lieu de 2 500 €</strong>, jusqu'au 31 décembre 2026, pour 2 personnes uniquement. Ta machine est incluse.</p></details>
-<details class="q of2" id="bfcard"><summary><span class="tag">-50 % jusqu'au 29 novembre</span><b>E-learning + visio</b></summary><p><s>1 000 €</s> <strong>500 €</strong>, avec la visio privée, jusqu'au 29 novembre. La machine s'achète à part.</p></details>
+<div class="lab">Choisis ta formule</div>
+<h2>Deux façons de <em>te former.</em></h2>
+<details class="q of2"><summary><span class="tag">1 place</span><b>Présentiel + machine</b></summary><p><strong>1 590 € au lieu de 2 500 €</strong>, jusqu'au 31 décembre 2026, pour 1 personne uniquement. Ta machine est incluse.</p></details>
+<details class="q of2" id="bfcard"><summary><b>E-learning + visio privée</b></summary><p><strong>1 000 €</strong>. Une journée complète en visio privée avec moi, comme en présentiel, avec en plus l'e-learning et le manuel de sculpture corporelle. Tout est identique au présentiel, mais à distance. La machine s'achète à part.</p></details>
 <p class="note">Les deux formules couvrent les 4 techniques&nbsp;: lipocavitation, radiofréquence, vacuum, lipolaser.</p>
 <figure class="v1"><video src="../img/temoignages/eleve5.mp4" poster="../img/temoignages/eleve5.jpg" controls preload="none" playsinline></video><figcaption><b>Cynthia</b>, « un petit comité, très convivial »</figcaption></figure>
 <a class="go" href="#go">Je choisis ma formule</a>
@@ -186,8 +186,8 @@ main{padding-bottom:90px}
 <label for="j">Où tu en es</label>
 <select id="j" name="PROJET" required>
 <option value="">Choisis…</option>
-<option>Je veux l'offre Black Friday e-learning</option>
-<option>Je veux le présentiel, 2 places</option>
+<option>Je veux la formation en visio privée</option>
+<option>Je veux le présentiel, dernière place</option>
 <option>Je veux me lancer</option>
 <option>Je suis déjà formée ailleurs</option>
 <option>J'ai déjà une machine</option>
@@ -210,10 +210,6 @@ main{padding-bottom:90px}
 <div class="sticky" id="st"><a href="#go">Recevoir le programme</a></div>
 <script>
 const now=new Date();
-if(now>=new Date('2026-11-30T00:00:00+01:00')){document.getElementById('bf').style.display='none';
- var c=document.getElementById('bfcard');if(c){var tg=c.querySelector('.tag');if(tg)tg.remove();c.querySelector('p').innerHTML="<strong>1\u00a0000\u00a0€</strong>, avec la visio privée. La machine s'achète à part."}
- var lb=document.querySelector('#offres .lab');if(lb)lb.textContent='Choisis ta formule';var hh=document.querySelector('#offres h2');if(hh)hh.textContent='Deux façons de te former.';
- document.querySelectorAll('#j option').forEach(function(o){if(/Black Friday/.test(o.textContent))o.remove()})}
 if(now>=new Date('2027-01-01')){document.getElementById('offre').style.display='none';document.getElementById('offres').style.display='none'}
 const st=document.getElementById('st'),go=document.getElementById('go');
 addEventListener('scroll',()=>{const r=go.getBoundingClientRect();st.style.display=(scrollY>500&&r.top>innerHeight)?'block':'none'},{passive:true});
