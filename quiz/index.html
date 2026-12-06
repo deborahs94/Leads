@@ -33,6 +33,9 @@ input[type=text],input[type=email],input[type=tel]{width:100%;box-sizing:border-
 .ok{display:none;margin-top:18px;padding:14px;background:#F8F6F1;border-radius:12px}
 </style>
 <style>footer .fl{height:70px;width:auto;display:block;margin:0 auto 14px}</style>
+<style>.js .rv{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}.js .rv.on{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.js .rv{opacity:1;transform:none;transition:none}}</style>
+<script>document.documentElement.className+=' js'</script>
 </head>
 <body>
 <div class="cover" role="img" aria-label="Deborah, praticienne et formatrice"></div>
@@ -105,5 +108,8 @@ f.onsubmit=async e=>{e.preventDefault();er.style.display='none';
   document.getElementById('pn').textContent=P;f.style.display='none';document.getElementById('ok').style.display='block';if(window.fbq)fbq('track','Lead');
  }catch(x){er.textContent='Petit souci de connexion, réessaie dans un instant.';er.style.display='block';b.disabled=false;b.textContent='Envoyer mes réponses'}};
 </script>
+<script>(function(){var els=document.querySelectorAll('main section,main .steps li,main h2,main p,.cta .wrap');els.forEach(function(e){e.classList.add('rv')});
+if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('on')});return}
+var o=new IntersectionObserver(function(a){a.forEach(function(x){if(x.isIntersecting){x.target.classList.add('on');o.unobserve(x.target)}})},{threshold:.15});els.forEach(function(e){o.observe(e)})})();</script>
 </body>
 </html>

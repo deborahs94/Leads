@@ -14,6 +14,9 @@
 <link rel="stylesheet" href="../../style.css?v=3">
 <style>.hero .wrap{position:relative}.logo{position:absolute;top:22px;left:22px;height:60px;width:auto}.hero .wrap{padding-top:96px}.me{position:absolute;top:18px;right:18px;width:96px;height:96px;border-radius:18px;border:2px solid #C9A45C;object-fit:cover;object-position:50% 20%;box-shadow:0 4px 14px rgba(0,0,0,.25)}.hero .k,.hero h1{padding-right:112px}</style>
 <style>footer .fl{height:70px;width:auto;display:block;margin:0 auto 14px}</style>
+<style>.js .rv{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}.js .rv.on{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.js .rv{opacity:1;transform:none;transition:none}}</style>
+<script>document.documentElement.className+=' js'</script>
 </head>
 <body>
 <div class="cover" role="img" aria-label="Deborah, praticienne et formatrice"></div>
@@ -54,5 +57,8 @@
 </div></div>
 <footer><img class="fl" src="../../img/logo-noir-or.png" alt="Deborah S Liporf94"><div class="sig">✦</div>Certifiée Qualiopi<br>Formatrice depuis 2018 · <span class="n-avis">141</span> avis Google</footer>
 <script src="https://deborahs94.github.io/Leads/avis.js" defer></script>
+<script>(function(){var els=document.querySelectorAll('main section,main .steps li,main h2,main p,.cta .wrap');els.forEach(function(e){e.classList.add('rv')});
+if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('on')});return}
+var o=new IntersectionObserver(function(a){a.forEach(function(x){if(x.isIntersecting){x.target.classList.add('on');o.unobserve(x.target)}})},{threshold:.15});els.forEach(function(e){o.observe(e)})})();</script>
 </body>
 </html>
