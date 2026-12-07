@@ -35,3 +35,6 @@ details p{margin:10px 0 0;color:var(--doux)}
 #qz .ch{display:block;width:100%;margin-top:12px;background:#fff;border:1px solid var(--filet);border-radius:12px;padding:18px;font:inherit;font-weight:600;color:var(--bordeaux);text-align:left;cursor:pointer}
 footer .fl{height:70px;width:auto;display:block;margin:0 auto 14px}
 .btn small{display:block;font-size:11px;letter-spacing:.1em;margin-top:3px;font-weight:500}
+
+.js .rv{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s ease}.js .rv.on{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.js .rv{opacity:1;transform:none;transition:none}}
