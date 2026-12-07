@@ -38,3 +38,5 @@ footer .fl{height:70px;width:auto;display:block;margin:0 auto 14px}
 
 .js .rv{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s ease}.js .rv.on{opacity:1;transform:none}
 @media (prefers-reduced-motion:reduce){.js .rv{opacity:1;transform:none;transition:none}}
+.gal{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:16px}.gal img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:14px;display:block}.gal img:first-child{grid-column:1/-1;aspect-ratio:4/3}
+.avisimg img{width:100%;border-radius:14px;display:block;margin-top:12px}
