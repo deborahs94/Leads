@@ -35,8 +35,9 @@
 .gate .btn{width:100%;margin-top:14px;border:0;cursor:pointer;background:#6B1526;color:#F8F6F1}
 .hp{position:absolute;left:-9999px}.er{display:none;color:#b3262e;font-size:14px;margin-top:10px;text-align:center}
 .appel{display:none}
-#b{animation:pulse 1.4s ease-in-out infinite;font-size:15px;padding:20px 22px;box-shadow:0 0 0 0 rgba(107,21,38,.6)}
-@keyframes pulse{0%{transform:scale(1);box-shadow:0 0 0 0 rgba(107,21,38,.55)}50%{transform:scale(1.05);box-shadow:0 0 0 14px rgba(107,21,38,0)}100%{transform:scale(1);box-shadow:0 0 0 0 rgba(107,21,38,0)}}
+#b{display:none;border:3px solid #C9A45C!important;animation:blink 1s ease-in-out infinite;font-size:15px;padding:20px 22px}
+#b.show{display:block}
+@keyframes blink{0%,100%{box-shadow:0 0 0 0 rgba(201,164,92,.9);border-color:#C9A45C}50%{box-shadow:0 0 18px 6px rgba(201,164,92,.75);border-color:#F3E3C3;opacity:.8}}
 </style>
 </head>
 <body>
