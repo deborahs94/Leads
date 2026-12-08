@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pourquoi te former avec moi</title>
+<meta name="claude:search" content="Page de présentation d'une formatrice en sculpture corporelle, pour les personnes déjà formées ailleurs. Des blocs qui s'empilent au défilement présentent sa méthode en 5 étapes et ce qui change, puis une FAQ renvoie vers des pages précises. Style crème, bordeaux et Playfair Display, comme une page de vente élégante.">
+<style>
+/* VOICE: douce et sûre d'elle, comme la page Leads
+   IDEA: des fiches de formatrice posées une à une sur la pile
+   PICTURE: photo de formation en couverture, puis cartes qui s'empilent
+   COLOUR and TYPE: crème #F8F6F1, bordeaux #6B1526, sombre #3E2028 ; Playfair Display 400 + Montserrat
+   LAYOUT: colonne de 640px, comme la page Leads */
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;1,400&display=swap');
+:root{color-scheme:light;--creme:#F8F6F1;--bordeaux:#6B1526;--sombre:#3E2028;--noir:#181818;--filet:#ddd3c7;--doux:#5e534e}
+*{margin:0;padding:0;box-sizing:border-box;min-width:0}
+body{background:var(--creme);color:var(--noir);font:400 16.5px/1.7 'Montserrat',system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
+.wrap{max-width:640px;margin:0 auto;padding:0 22px}
+em{font-style:italic;color:var(--bordeaux)}
+.lab{font-size:11.5px;letter-spacing:.3em;text-transform:uppercase;color:var(--bordeaux);font-weight:600}
+h2{font-family:'Playfair Display',Georgia,serif;font-weight:400;font-size:clamp(26px,6vw,34px);line-height:1.18;margin:10px 0 16px}
+section{padding:44px 0 8px}
+.up{opacity:0;transform:translateY(28px);transition:opacity .7s ease,transform .7s ease}.up.on{opacity:1;transform:none}
+a:focus-visible,summary:focus-visible{outline:2px solid var(--bordeaux);outline-offset:3px}
+
+</style>
+</head>
+<body>
+
+<style>
+.cover{position:relative;height:min(118vw,620px);background:#cfc6bb url(img/formation-1.jpg) center 55%/cover}
+.cover::after{content:"";position:absolute;inset:auto 0 0 0;height:62%;background:linear-gradient(180deg,rgba(248,246,241,0),rgba(248,246,241,.78) 55%,#F8F6F1)}
+.cover-txt{position:relative;margin-top:-170px;z-index:2;text-align:center;padding:0 22px}
+.cover-txt .k{font-size:11.5px;letter-spacing:.32em;text-transform:uppercase;color:var(--bordeaux);font-weight:600}
+.cover-txt h1{font-family:'Playfair Display',Georgia,serif;font-weight:400;font-size:clamp(34px,9vw,52px);line-height:1.08;margin:12px 0}
+.cover-txt p{color:#3f3733;max-width:30em;margin:0 auto}
+</style>
+<div class="cover" role="img" aria-label="Deborah en formation avec une élève"></div>
+<div class="cover-txt">
+  <div class="k">Deborah.S · depuis 2018</div>
+  <h1>Déjà formée ailleurs&nbsp;?<br><em>Voici ce que je t'apporte en plus</em></h1>
+  <p>Je n'enseigne que ce que j'ai vérifié moi-même</p>
+</div>
+
+<main class="wrap">
+<section>
+  <div class="lab">Ma méthode</div>
+  <h2>5 étapes, <em>dans cet ordre</em></h2>
+  <ul class="stack" id="piliers"></ul>
+</section>
+<style>
+.gal{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:8px}
+.gal img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:12px;display:block}
+.gal img:nth-child(2){transform:translateY(14px)}
+</style>
+<section class="up">
+  <div class="lab">En cabine</div>
+  <h2>Mes gestes, <em>au quotidien</em></h2>
+  <div class="gal"><img src="img/p04_0.jpg" alt="Séance de lipocavitation" loading="lazy"><img src="img/p13_1.jpg" alt="Séance en cabine" loading="lazy"><img src="img/p41_3.jpg" alt="Séance de radiofréquence" loading="lazy"></div>
+</section>
+<style>
+.proof{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:8px}
+.proof div{background:#fff;border:1px solid var(--filet);border-radius:14px;padding:18px;text-align:center}
+.proof b{display:block;font-family:'Playfair Display',serif;font-weight:400;font-size:24px;color:var(--bordeaux);line-height:1.2}
+.proof span{font-size:13.5px;color:var(--doux)}
+</style>
+<section>
+  <div class="lab">Qui je suis</div>
+  <h2>Une formatrice <em>qui pratique encore</em></h2>
+  <div class="proof">
+    <div><b>Depuis 2018</b><span>en cabine</span></div>
+    <div><b>Qualiopi</b><span>organisme certifié</span></div>
+    <div><b>141 avis</b><span>Google, 5 étoiles</span></div>
+    <div><b>18 formations</b><span>et diplômes en beauté et bien-être</span></div>
+  </div>
+</section>
+<style>
+.stack{list-style:none;margin:12px 0 30px}
+.stack li{position:relative;background:#fff;border:1px solid var(--filet);border-radius:16px;padding:18px 20px 18px 74px;margin-top:12px;opacity:0;transform:translateX(40px);transition:opacity .5s ease,transform .5s ease}
+.stack li.on{opacity:1;transform:none}
+.stack li::before{content:var(--n);position:absolute;left:20px;top:14px;font-family:'Playfair Display',serif;font-size:32px;color:var(--bordeaux)}
+.stack b{display:block;font-family:'Playfair Display',serif;font-weight:400;font-size:22px;color:var(--bordeaux);line-height:1.2}
+.stack span{color:var(--doux);font-size:15px}
+.duo{position:sticky;background:#fff;border:1px solid var(--filet);border-radius:16px;margin-top:16px;overflow:hidden;box-shadow:0 -10px 28px -18px rgba(62,32,40,.35)}
+.duo div{padding:18px 20px}
+.duo .a{background:#9C7A4B;color:#F8F6F1;font-size:15px}
+.duo .b{border-top:2px solid var(--bordeaux);position:relative;overflow:hidden;padding-right:96px!important}
+.duo .b::after{content:"";position:absolute;top:0;right:0;width:120px;height:100%;background:url(img/deborah.jpg) center 18%/cover;-webkit-mask-image:linear-gradient(to left,#000 30%,transparent);mask-image:linear-gradient(to left,#000 30%,transparent);opacity:.9}
+.duo small{display:block;font-size:11px;letter-spacing:.24em;text-transform:uppercase;font-weight:600;margin-bottom:6px;color:#F3E3C3}
+.duo .b small{color:var(--bordeaux);font-size:16px;font-weight:800}
+</style>
+<section>
+  <div class="lab">La différence</div>
+  <h2>Ce qui change par rapport à <em>ta première formation</em></h2>
+  <div id="diff" style="padding-bottom:30px"></div>
+</section>
+
+
+<style>
+.vid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.vid figure{margin:0}.vid video{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:14px;background:#ddd;display:block}
+.vid figcaption{font-size:13px;color:var(--doux);margin-top:6px;line-height:1.4}.vid b{color:var(--bordeaux);font-weight:600}
+.res{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.res img,.avis img,.photo{width:100%;border-radius:14px;display:block}
+.avis{display:grid;gap:12px}.photo{margin-top:12px;aspect-ratio:4/5;object-fit:cover}
+@media(max-width:520px){.vid{grid-template-columns:1fr 1fr}}
+</style>
+<section>
+  <div class="lab">Mes élèves</div>
+  <h2>Elles en parlent <em>mieux que moi</em></h2>
+  <div class="vid">
+    <figure><video src="img/temoignages/eleve3.mp4" poster="img/temoignages/eleve3.jpg" controls preload="none" playsinline></video><figcaption><b>Melinda</b>, qui appréhendait sa première cliente</figcaption></figure>
+    <figure><video src="img/temoignages/eleve5.mp4" poster="img/temoignages/eleve5.jpg" controls preload="none" playsinline></video><figcaption><b>Cynthia</b>, « un petit comité, très convivial »</figcaption></figure>
+    <figure><video src="img/temoignages/eleve4.mp4" poster="img/temoignages/eleve4.jpg" controls preload="none" playsinline></video><figcaption><b>Jade</b>, plus de 700 km pour venir se former</figcaption></figure>
+  </div>
+  
+</section>
+<section>
+  <div class="lab">Résultats</div>
+  <h2>Ce que tu vas <em>apprendre à obtenir</em></h2>
+  <div class="res"><img src="img/resultats/r1.jpg" alt="Avant / après, cliente 1" loading="lazy"><img src="img/resultats/r2.jpg" alt="Avant / après, cliente 2" loading="lazy"><img src="img/resultats/r3.jpg" alt="Avant / après, cliente 3" loading="lazy"><img src="img/resultats/r4.jpg" alt="Avant / après, cliente 4" loading="lazy"></div>
+</section>
+<section>
+  <div class="lab">Avis Google</div>
+  <h2><span class="n-avis">141</span> avis, <em>5 étoiles</em></h2>
+  <div class="avis"><img src="img/avis/nathalie.jpg" alt="Avis Google de Nathalie" loading="lazy"><img src="img/avis/tatiana.jpg" alt="Avis Google de Tatiana" loading="lazy"><img src="img/avis/vanessa.jpg" alt="Avis Google de Vanessa" loading="lazy"></div>
+</section>
+
+<style>
+.fold{background:#fff;border:1px solid var(--filet);border-radius:16px;margin-top:10px}
+.fold>summary{list-style:none;cursor:pointer;display:block;padding:20px 56px 20px 22px;position:relative;font-family:'Playfair Display',serif;font-size:21px;line-height:1.25}
+.fold>summary::-webkit-details-marker{display:none}
+.fold>summary::after{content:"+";position:absolute;right:22px;top:50%;margin-top:-18px;font-size:32px;line-height:1;color:var(--bordeaux);transition:transform .2s}
+.fold[open]>summary::after{transform:rotate(45deg)}
+.fold p{padding:0 22px 6px;color:#3f3733;font-size:15.5px}
+.fold a.go{display:block;margin:10px 22px 20px;text-decoration:none;background:var(--creme);border:1px solid var(--filet);border-radius:12px;padding:14px 16px;color:var(--bordeaux);font-weight:600;font-size:14.5px}
+.fold a.go::after{content:" →"}
+</style>
+<section class="up">
+  <div class="lab">Tes questions</div>
+  <h2>Mes réponses, <em>sans détour</em></h2>
+  <div id="faq"></div>
+</section>
+</main>
+
+<style>
+.cta{background:var(--bordeaux);color:var(--creme);margin-top:48px;padding:44px 0 48px;text-align:center}
+.cta h2{color:var(--creme)}.cta p{color:rgba(248,246,241,.85);font-weight:300}
+.btn{display:block;max-width:380px;margin:26px auto 0;background:var(--creme);color:var(--bordeaux);text-decoration:none;font-weight:600;font-size:13.5px;letter-spacing:.2em;text-transform:uppercase;padding:19px 22px;border-radius:10px}
+.btn2{display:inline-block;margin-top:18px;color:var(--creme);font-size:14px;border-bottom:1px solid rgba(248,246,241,.5);text-decoration:none}
+footer{text-align:center;padding:34px 22px 44px;font-size:13px;color:var(--doux)}
+footer img{width:90px;display:block;margin:0 auto 12px}
+</style>
+<div class="cta"><div class="wrap">
+  <h2>Tu veux voir <em style="color:#e6c9ce">le programme&nbsp;?</em></h2>
+  <p>Je t'envoie le programme, les dates et ce que mes élèves en disent. Tu décides ensuite, sans pression</p>
+  <a class="btn" href="https://deborahs94.github.io/Leads/contact/#f">Recevoir le programme</a>
+  <a class="btn2" href="https://deborahs94.github.io/Leads/test/">Faire d'abord le test en 1 minute</a>
+</div></div>
+<footer><img src="img/logo-noir-or.png" alt="Deborah.S">Deborah.S · Certifiée Qualiopi · 141 avis Google</footer>
+
+<script>
+{
+const L='https://deborahs94.github.io/Leads/';
+const piliers=[["Observer","La peau, la zone, la cliente, avant de toucher la machine"],["Tester","Tu vérifies avant de promettre quoi que ce soit"],["Différencier","Graisse, peau relâchée ou rétention : ce n'est pas le même soin"],["Choisir","Le bon soin pour elle, pas le soin à la mode"],["Vérifier","Tu mesures le résultat, séance après séance"]];
+const ul=document.getElementById('piliers');ul.innerHTML=piliers.map((p,i)=>`<li style="--n:'0${i+1}'"><b>${p[0]}</b><span>${p[1]}</span></li>`).join('');
+new IntersectionObserver((es,o)=>{if(es[0].isIntersecting){[...ul.children].forEach((li,i)=>setTimeout(()=>li.classList.add('on'),150+i*450));o.disconnect()}},{threshold:.05}).observe(ul);
+
+const diff=[["Tu connais les réglages de ta machine","Tu sais quand l'utiliser, et surtout quand ne pas l'utiliser"],["Tu fais le même protocole pour toutes","Tu fais un vrai bilan et tu adaptes le soin à chaque cliente"],["Tu espères un résultat","Tu mesures et tu montres le résultat à ta cliente"],["Tu es seule après la formation","Tu as des guides, des fiches et une formatrice qui pratique encore"]];
+document.getElementById('diff').innerHTML=diff.map((d,i)=>`<div class="duo" style="top:${20+i*14}px"><div class="a"><small>Souvent ailleurs</small>${d[0]}</div><div class="b"><small>Avec moi</small>${d[1]}</div></div>`).join('');
+
+const faq=[["Je suis déjà formée, qu'est-ce que tu m'apportes de plus ?","Ma méthode : observer, tester, différencier, choisir, vérifier. Tu repars en sachant raisonner devant chaque cliente, pas avec une liste de réglages. Fais le test pour voir ce qu'il te manque","test/","Faire le test en 1 minute"],["Combien de cures pour rentabiliser ?","Ça dépend de tes prix. Mon calcul te le montre en nombre de cures, en quelques secondes","praticiennes/calcul/","Faire le calcul"],["Combien coûte la formation ?","Je t'envoie le programme avec le prix et les dates, pour que tu aies tout sous les yeux","contact/#f","Recevoir le programme"],["J'habite loin","La formation dure une seule journée : tu arrives le matin, tu repars le soir. Jade est venue de plus de 700 km. Il existe aussi une formule à distance","contact/#f","Me poser la question"],["J'ai déjà une machine, je dois en racheter une ?","Pas forcément. Mon guide t'aide à voir si la tienne convient","cadeaux/guide-machine.pdf","Lire le guide machine"],["Je n'ai pas encore de modèles","C'est normal au début. Je t'explique où les trouver et comment réussir ton premier avant/après","praticiennes/modeles/","Trouver mes premières modèles"]];
+document.getElementById('faq').innerHTML=faq.map(f=>`<details class="fold"><summary>${f[0]}</summary><p>${f[1]}</p><a class="go" href="${L+f[2]}">${f[3]}</a></details>`).join('');
+
+document.querySelectorAll('.proof>div,.res img,.vid figure,.avis img,.fold').forEach(e=>e.classList.add('up'));
+let q=[],t=null;const run=()=>{const el=q.shift();if(!el){t=null;return}el.classList.add('on');t=setTimeout(run,90)};
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){q.push(e.target);io.unobserve(e.target);if(!t)run()}}),{threshold:.2});
+document.querySelectorAll('.up').forEach(el=>io.observe(el));
+
+}
+</script>
+</body>
+</html>
