@@ -70,7 +70,7 @@
 {
 const T=["Tu as peur de te tromper ?","La question à poser avant de payer","Le piège de la machine","Est-ce que ça vaut le coup ?","Tes premières modèles, et la suite"];
 const U='https://9ccfbb65.sibforms.com/serve/MUIFADVIp8G3PoHO5djQE7HcgI_I-vXe-XgYMrE-30toz749RUPr2JQ52rgungCasQJxpKoG2laABGzddWFdbC6RZYTvRWFKTtkiSYWF74MxbLqh0Ag5Q-zA_legsFhX1smktEyjy_HIE8zo2CnZj5nV9WnlNJad9F5nCSet7OY8S-5dih8K43KJmuBZz-Zez-hK8pMSLbjX9pRYQg==';
-let open=false;try{if(/[?&]test/.test(location.search))localStorage.removeItem('ds_lancer');open=localStorage.getItem('ds_lancer')==='1'}catch(x){}
+let open=false;try{if(/[?&]test/.test(location.search))localStorage.removeItem('ds_lancer2');open=localStorage.getItem('ds_lancer2')==='1'}catch(x){}
 const v=document.getElementById('v'),list=document.getElementById('list'),f=document.getElementById('f');
 let cur=1;
 const draw=()=>{list.innerHTML=T.map((t,i)=>{const n=i+1,lk=n>1&&!open;return `<li data-n="${n}" class="${lk?'lock':''} ${n===cur?'on':''}"><img src="video/${n}.jpg" alt=""><span><small>VIDÉO ${n} ${lk?'· 🔒':(n===cur?'· EN COURS':'')}</small><b>${t}</b></span></li>`}).join('');f.style.display=open?'none':'block';document.getElementById('appel').style.display=open?'block':'none'};
@@ -84,7 +84,7 @@ f.addEventListener('submit',async e=>{e.preventDefault();const er=document.getEl
  if(!P||!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(E)||Tl.replace(/\D/g,'').length<9||!document.getElementById('c').checked){er.textContent="Remplis ton prénom, un e-mail et un téléphone valides, et coche la case";er.style.display='block';return}
  const [cc,num]=tel(Tl);b.disabled=true;b.textContent='Un instant…';
  try{await fetch(U,{method:'POST',mode:'no-cors',body:new URLSearchParams({EMAIL:E,PRENOM:P,SMS__COUNTRY_CODE:cc,SMS:num,PROJET:'Formation',email_address_check:document.getElementById('hp').value,locale:'fr'})});
-  open=true;try{localStorage.setItem('ds_lancer','1')}catch(x){}if(window.fbq)fbq('track','Lead');play(2);
+  open=true;try{localStorage.setItem('ds_lancer2','1')}catch(x){}if(window.fbq)fbq('track','Lead');play(2);
  }catch(x){er.textContent='Petit souci de connexion, réessaie dans un instant';er.style.display='block';b.disabled=false;b.textContent='Voir la suite'}});
 draw();
 }
