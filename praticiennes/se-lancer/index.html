@@ -27,7 +27,7 @@
 .list li b{display:block;font-family:'Playfair Display',Georgia,serif;font-weight:400;font-size:19px;line-height:1.2}
 .list li small{color:#6B1526;font-weight:600;font-size:12.5px;letter-spacing:.06em}
 .list li.lock{opacity:.75}.list li.on{border:2px solid #6B1526}
-.gate{background:#fff;border:2px solid #6B1526;border-radius:18px;padding:22px;margin:24px auto 0;max-width:420px}
+.gate{margin:28px -22px 0;padding:0}.gate h2,.gate>p{padding:0 22px}
 .gate h2{font-family:'Playfair Display',Georgia,serif;font-weight:400;font-size:26px;line-height:1.2;margin:0 0 6px;text-align:center}
 .gate p{text-align:center;color:#3f3733;margin:0 0 14px;font-size:15px}
 .gate input[type=text],.gate input[type=email],.gate input[type=tel]{width:100%;font:16px Montserrat,sans-serif;padding:14px;border:1px solid #ddd3c7;border-radius:10px;margin-top:8px;background:#F8F6F1}
@@ -50,8 +50,8 @@
 <div class="gate" id="f">
 <h2>Débloque les <em>4 vidéos suivantes</em></h2>
 <p>Laisse ton prénom, ton e-mail et ton téléphone, les vidéos s'ouvrent juste après</p>
-<iframe id="bf" src="https://9ccfbb65.sibforms.com/serve/MUIFADVIp8G3PoHO5djQE7HcgI_I-vXe-XgYMrE-30toz749RUPr2JQ52rgungCasQJxpKoG2laABGzddWFdbC6RZYTvRWFKTtkiSYWF74MxbLqh0Ag5Q-zA_legsFhX1smktEyjy_HIE8zo2CnZj5nV9WnlNJad9F5nCSet7OY8S-5dih8K43KJmuBZz-Zez-hK8pMSLbjX9pRYQg==" title="Formulaire" style="width:100%;height:760px;border:0;border-radius:12px;background:#F8F6F1" scrolling="auto"></iframe>
-<button class="btn" id="b" type="button" style="display:none">Voir la suite</button>
+<iframe id="bf" src="https://9ccfbb65.sibforms.com/serve/MUIFADVIp8G3PoHO5djQE7HcgI_I-vXe-XgYMrE-30toz749RUPr2JQ52rgungCasQJxpKoG2laABGzddWFdbC6RZYTvRWFKTtkiSYWF74MxbLqh0Ag5Q-zA_legsFhX1smktEyjy_HIE8zo2CnZj5nV9WnlNJad9F5nCSet7OY8S-5dih8K43KJmuBZz-Zez-hK8pMSLbjX9pRYQg==" title="Formulaire" style="width:100%;height:900px;border:0;display:block;background:transparent" scrolling="auto"></iframe>
+<div style="padding:0 22px"><button class="btn" id="b" type="button">J'ai envoyé, je regarde la suite</button></div>
 </div>
 </main>
 <div class="cta appel" id="appel"><div class="wrap">
@@ -74,7 +74,7 @@ list.addEventListener('click',e=>{const li=e.target.closest('li');if(li)play(+li
 v.addEventListener('ended',()=>{if(cur===1&&!open){f.scrollIntoView({behavior:'smooth',block:'center'});return}if(cur<5)play(cur+1);else document.getElementById('appel').scrollIntoView({behavior:'smooth'})});
 let loads=0;const bf=document.getElementById('bf'),bb=document.getElementById('b');
 const unlock=()=>{open=true;try{localStorage.setItem('ds_lancer2','1')}catch(x){}if(window.fbq)fbq('track','Lead');play(2)};
-bf.addEventListener('load',()=>{loads++;if(loads>1){bb.style.display='block';setTimeout(unlock,2500)}});
+bf.addEventListener('load',()=>{loads++;if(loads>1)setTimeout(unlock,1500)});
 bb.addEventListener('click',unlock);
 draw();
 }
