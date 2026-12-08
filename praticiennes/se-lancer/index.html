@@ -83,7 +83,7 @@ f.addEventListener('submit',async e=>{e.preventDefault();const er=document.getEl
  const P=document.getElementById('p').value.trim(),E=document.getElementById('e').value.trim(),Tl=document.getElementById('t').value.trim();
  if(!P||!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(E)||Tl.replace(/\D/g,'').length<9||!document.getElementById('c').checked){er.textContent="Remplis ton prénom, un e-mail et un téléphone valides, et coche la case";er.style.display='block';return}
  const [cc,num]=tel(Tl);b.disabled=true;b.textContent='Un instant…';
- try{await fetch(U,{method:'POST',mode:'no-cors',body:new URLSearchParams({EMAIL:E,PRENOM:P,SMS__COUNTRY_CODE:cc,SMS:num,PROJET:'Se lancer (5 vidéos)',email_address_check:document.getElementById('hp').value,locale:'fr'})});
+ try{await fetch(U,{method:'POST',mode:'no-cors',body:new URLSearchParams({EMAIL:E,PRENOM:P,SMS__COUNTRY_CODE:cc,SMS:num,PROJET:'Formation',email_address_check:document.getElementById('hp').value,locale:'fr'})});
   open=true;try{localStorage.setItem('ds_lancer','1')}catch(x){}if(window.fbq)fbq('track','Lead');play(2);
  }catch(x){er.textContent='Petit souci de connexion, réessaie dans un instant';er.style.display='block';b.disabled=false;b.textContent='Voir la suite'}});
 draw();
