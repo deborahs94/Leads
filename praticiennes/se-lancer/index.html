@@ -47,17 +47,12 @@
 <main class="wrap">
 <video class="v" id="v" src="video/1.mp4" poster="video/1.jpg" controls playsinline preload="metadata"></video>
 <ul class="list" id="list"></ul>
-<form class="gate" id="f" novalidate>
+<div class="gate" id="f">
 <h2>Débloque les <em>4 vidéos suivantes</em></h2>
-<p>Laisse ton prénom, ton e-mail et ton téléphone, les vidéos s'ouvrent tout de suite</p>
-<input type="text" id="p" placeholder="Ton prénom" autocomplete="given-name">
-<input type="email" id="e" placeholder="Ton e-mail" autocomplete="email">
-<input type="tel" id="t" placeholder="Ton téléphone" autocomplete="tel">
-<input class="hp" id="hp" tabindex="-1" autocomplete="off">
-<label class="cb"><input type="checkbox" id="c"><span>J'accepte que Deborah m'envoie la suite et me recontacte. <a href="../../confidentialite/">Confidentialité</a></span></label>
-<button class="btn" id="b" type="submit">Voir la suite</button>
-<div class="er" id="er"></div>
-</form>
+<p>Laisse ton prénom, ton e-mail et ton téléphone, les vidéos s'ouvrent juste après</p>
+<iframe id="bf" src="https://9ccfbb65.sibforms.com/serve/MUIFADVIp8G3PoHO5djQE7HcgI_I-vXe-XgYMrE-30toz749RUPr2JQ52rgungCasQJxpKoG2laABGzddWFdbC6RZYTvRWFKTtkiSYWF74MxbLqh0Ag5Q-zA_legsFhX1smktEyjy_HIE8zo2CnZj5nV9WnlNJad9F5nCSet7OY8S-5dih8K43KJmuBZz-Zez-hK8pMSLbjX9pRYQg==" title="Formulaire" style="width:100%;height:760px;border:0;border-radius:12px;background:#F8F6F1" scrolling="auto"></iframe>
+<button class="btn" id="b" type="button" style="display:none">Voir la suite</button>
+</div>
 </main>
 <div class="cta appel" id="appel"><div class="wrap">
 <h2>On regarde ton projet <em>ensemble&nbsp;?</em></h2>
@@ -77,15 +72,10 @@ const draw=()=>{list.innerHTML=T.map((t,i)=>{const n=i+1,lk=n>1&&!open;return `<
 const play=n=>{if(n>1&&!open){f.scrollIntoView({behavior:'smooth',block:'center'});return}cur=n;v.src=`video/${n}.mp4`;v.poster=`video/${n}.jpg`;draw();v.scrollIntoView({behavior:'smooth',block:'start'});v.play().catch(()=>{})};
 list.addEventListener('click',e=>{const li=e.target.closest('li');if(li)play(+li.dataset.n)});
 v.addEventListener('ended',()=>{if(cur===1&&!open){f.scrollIntoView({behavior:'smooth',block:'center'});return}if(cur<5)play(cur+1);else document.getElementById('appel').scrollIntoView({behavior:'smooth'})});
-function tel(x){x=x.replace(/[^\d+]/g,'');let cc='+33';if(x.startsWith('00'))x='+'+x.slice(2);
- if(x.startsWith('+')){const m=x.match(/^\+(590|594|596|262|269|687|689|352|212|213|216|33|32|41|\d{1,3})(\d+)$/);if(m){cc='+'+m[1];x=m[2]}}return [cc,x.replace(/^0/,'')]}
-f.addEventListener('submit',async e=>{e.preventDefault();const er=document.getElementById('er'),b=document.getElementById('b');er.style.display='none';
- const P=document.getElementById('p').value.trim(),E=document.getElementById('e').value.trim(),Tl=document.getElementById('t').value.trim();
- if(!P||!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(E)||Tl.replace(/\D/g,'').length<9||!document.getElementById('c').checked){er.textContent="Remplis ton prénom, un e-mail et un téléphone valides, et coche la case";er.style.display='block';return}
- const [cc,num]=tel(Tl);b.disabled=true;b.textContent='Un instant…';
- try{await fetch(U,{method:'POST',mode:'no-cors',body:new URLSearchParams({EMAIL:E,PRENOM:P,SMS__COUNTRY_CODE:cc,SMS:num,PROJET:'Formation',email_address_check:document.getElementById('hp').value,locale:'fr'})});
-  open=true;try{localStorage.setItem('ds_lancer2','1')}catch(x){}if(window.fbq)fbq('track','Lead');play(2);
- }catch(x){er.textContent='Petit souci de connexion, réessaie dans un instant';er.style.display='block';b.disabled=false;b.textContent='Voir la suite'}});
+let loads=0;const bf=document.getElementById('bf'),bb=document.getElementById('b');
+const unlock=()=>{open=true;try{localStorage.setItem('ds_lancer2','1')}catch(x){}if(window.fbq)fbq('track','Lead');play(2)};
+bf.addEventListener('load',()=>{loads++;if(loads>1){bb.style.display='block';setTimeout(unlock,2500)}});
+bb.addEventListener('click',unlock);
 draw();
 }
 </script>
