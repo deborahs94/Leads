@@ -47,7 +47,7 @@
 <a class="hl" href="contact/"><b>Reçois le programme et les dates</b><br>Ma formation en privé, les témoignages de mes élèves, les places restantes.</a>
 <p class="note" style="text-align:center;margin:14px 0 4px">Déjà formée ailleurs&nbsp;? <a href="praticiennes/pourquoi-moi/" style="color:var(--bordeaux);font-weight:600">Voici ce que je t'apporte en plus</a></p>
 <details class="fold more"><summary><span class="fs">D'autres guides offerts</span></summary>
-<div id="gate"><p class="note" style="text-align:center;margin:10px 0 0">Laisse tes coordonnées, les guides s'ouvrent juste après</p><div class="bfw"><iframe class="bf" id="bf1" src="https://9ccfbb65.sibforms.com/serve/MUIFADVIp8G3PoHO5djQE7HcgI_I-vXe-XgYMrE-30toz749RUPr2JQ52rgungCasQJxpKoG2laABGzddWFdbC6RZYTvRWFKTtkiSYWF74MxbLqh0Ag5Q-zA_legsFhX1smktEyjy_HIE8zo2CnZj5nV9WnlNJad9F5nCSet7OY8S-5dih8K43KJmuBZz-Zez-hK8pMSLbjX9pRYQg==" title="Formulaire" loading="lazy"></iframe></div><button type="button" class="gbtn" id="gb">👉 J'ai envoyé, j'ouvre les guides</button></div>
+<div id="gate"><p class="note" style="text-align:center;margin:10px 0 0">Laisse tes coordonnées, les guides s'ouvrent juste après</p><div class="bfw"><iframe class="bf" id="bf1" src="https://9ccfbb65.sibforms.com/serve/MUIFADVIp8G3PoHO5djQE7HcgI_I-vXe-XgYMrE-30toz749RUPr2JQ52rgungCasQJxpKoG2laABGzddWFdbC6RZYTvRWFKTtkiSYWF74MxbLqh0Ag5Q-zA_legsFhX1smktEyjy_HIE8zo2CnZj5nV9WnlNJad9F5nCSet7OY8S-5dih8K43KJmuBZz-Zez-hK8pMSLbjX9pRYQg==" title="Formulaire" loading="lazy"></iframe></div></div>
 <div class="list in" id="gl" hidden>
 <a href="praticiennes/modeles/"><b>Comment trouver tes premières modèles</b><br>Où les trouver, réussir ton premier avant/après.</a>
 <a href="praticiennes/calcul/"><b>Ta formation payée en combien de cures&nbsp;?</b><br>Le calcul de Deborah&nbsp;: choisis ta formule, règle les curseurs.</a>
@@ -83,10 +83,10 @@ if(location.hash){var d=document.getElementById(location.hash.slice(1));if(d&&d.
 </script>
 <script>
 (function(){var ok=false;try{ok=localStorage.getItem('ds_guides')==='1'}catch(x){}
-var g=document.getElementById('gate'),l=document.getElementById('gl'),b=document.getElementById('gb'),f=document.getElementById('bf1');
-function open(){try{localStorage.setItem('ds_guides','1')}catch(x){}g.style.display='none';l.hidden=false}
-if(ok)open();b.onclick=open;var n=0;f.addEventListener('load',function(){n++;if(n>1)setTimeout(open,1500)});
-var st=0;addEventListener('blur',function(){setTimeout(function(){if(!st&&document.activeElement===f){st=1;setTimeout(function(){b.classList.add('show')},20000)}},0)});})();
+var g=document.getElementById('gate'),l=document.getElementById('gl');
+function open(){try{localStorage.setItem('ds_guides','1')}catch(x){}g.style.display='none';l.hidden=false;if(window.fbq)fbq('track','Lead')}
+if(ok){g.style.display='none';l.hidden=false}
+addEventListener('message',function(e){if(e.data==='brevo-ok'&&e.origin===location.origin)open()});})();
 </script>
 <script src="https://deborahs94.github.io/Leads/avis.js" defer></script>
 </body></html>

@@ -54,7 +54,7 @@
 <h2>Débloque les <em>4 vidéos suivantes</em></h2>
 <p>Laisse ton prénom, ton e-mail et ton téléphone, les vidéos s'ouvrent juste après</p>
 <iframe id="bf" src="https://9ccfbb65.sibforms.com/serve/MUIFADVIp8G3PoHO5djQE7HcgI_I-vXe-XgYMrE-30toz749RUPr2JQ52rgungCasQJxpKoG2laABGzddWFdbC6RZYTvRWFKTtkiSYWF74MxbLqh0Ag5Q-zA_legsFhX1smktEyjy_HIE8zo2CnZj5nV9WnlNJad9F5nCSet7OY8S-5dih8K43KJmuBZz-Zez-hK8pMSLbjX9pRYQg==" title="Formulaire" style="width:100%;height:900px;border:0;display:block;background:transparent" scrolling="auto"></iframe>
-<div style="padding:0 22px"><button class="btn" id="b" type="button">👉 J'ai envoyé, je regarde la suite</button></div>
+
 </div>
 </main>
 <div class="cta appel" id="appel"><div class="wrap">
@@ -75,12 +75,8 @@ const draw=()=>{list.innerHTML=T.map((t,i)=>{const n=i+1,lk=n>1&&!open;return `<
 const play=n=>{if(n>1&&!open){f.scrollIntoView({behavior:'smooth',block:'center'});return}cur=n;v.src=`video/${n}.mp4`;v.poster=`video/${n}.jpg`;draw();v.scrollIntoView({behavior:'smooth',block:'start'});v.play().catch(()=>{})};
 list.addEventListener('click',e=>{const li=e.target.closest('li');if(li)play(+li.dataset.n)});
 v.addEventListener('ended',()=>{if(cur===1&&!open){f.scrollIntoView({behavior:'smooth',block:'center'});return}if(cur<5)play(cur+1);else document.getElementById('appel').scrollIntoView({behavior:'smooth'})});
-let loads=0;const bf=document.getElementById('bf'),bb=document.getElementById('b');
 const unlock=()=>{open=true;try{localStorage.setItem('ds_lancer2','1')}catch(x){}if(window.fbq)fbq('track','Lead');play(2)};
-bf.addEventListener('load',()=>{loads++;if(loads>1)setTimeout(unlock,1500)});
-bb.addEventListener('click',unlock);
-let st=0;const arm=()=>{if(st)return;st=1;setTimeout(()=>bb.classList.add('show'),20000)};
-addEventListener('blur',()=>{setTimeout(()=>{if(document.activeElement===bf)arm()},0)});
+addEventListener('message',e=>{if(e.data==='brevo-ok'&&e.origin===location.origin)unlock()});
 draw();
 }
 </script>
