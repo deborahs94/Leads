@@ -79,7 +79,7 @@ let loads=0;const bf=document.getElementById('bf'),bb=document.getElementById('b
 const unlock=()=>{open=true;try{localStorage.setItem('ds_lancer2','1')}catch(x){}if(window.fbq)fbq('track','Lead');play(2)};
 bf.addEventListener('load',()=>{loads++;if(loads>1)setTimeout(unlock,1500)});
 bb.addEventListener('click',unlock);
-let st=0;const arm=()=>{if(st)return;st=1;setTimeout(()=>bb.classList.add('show'),15000)};
+let st=0;const arm=()=>{if(st)return;st=1;setTimeout(()=>bb.classList.add('show'),20000)};
 addEventListener('blur',()=>{setTimeout(()=>{if(document.activeElement===bf)arm()},0)});
 draw();
 }
