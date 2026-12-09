@@ -8,7 +8,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <title>Guides offerts · Deborah.S</title>
 <meta name="description" content="Les guides offerts de Deborah.S, praticienne et formatrice à Créteil depuis 2018.">
-<link rel="stylesheet" href="style.css?v=5"><style>.bfw{height:720px;overflow:hidden;margin:8px 0 0;border-radius:12px}.bf{width:125%;height:900px;border:0;display:block;transform:scale(.8);transform-origin:0 0;background:#F8F6F1}
+<link rel="stylesheet" href="style.css?v=5"><style>
 .gbtn{display:none;width:100%;margin-top:12px;padding:18px;border-radius:10px;background:#6B1526;color:#F8F6F1;font:600 15px Montserrat,sans-serif;border:3px solid #C9A45C;animation:gblink 1s ease-in-out infinite;cursor:pointer}.gbtn.show{display:block}
 @keyframes gblink{0%,100%{box-shadow:0 0 0 0 rgba(201,164,92,.9)}50%{box-shadow:0 0 18px 6px rgba(201,164,92,.75);opacity:.85}}</style>
 <script src="/Leads/pixel.js" defer></script>
@@ -48,7 +48,7 @@
 <a class="hl" href="contact/"><b>Reçois le programme et les dates</b><br>Ma formation en privé, les témoignages de mes élèves, les places restantes.</a>
 <p class="note" style="text-align:center;margin:14px 0 4px">Déjà formée ailleurs&nbsp;? <a href="praticiennes/pourquoi-moi/" style="color:var(--bordeaux);font-weight:600">Voici ce que je t'apporte en plus</a></p>
 <details class="fold more"><summary><span class="fs">D'autres guides offerts</span></summary>
-<div id="gate"><p style="text-align:center;margin:4px 14px 0;font-size:14px;color:var(--doux)">Laisse tes coordonnées, les guides s'ouvrent juste après</p><div class="bfw"><iframe class="bf" id="bf1" src="https://9ccfbb65.sibforms.com/serve/MUIFADVIp8G3PoHO5djQE7HcgI_I-vXe-XgYMrE-30toz749RUPr2JQ52rgungCasQJxpKoG2laABGzddWFdbC6RZYTvRWFKTtkiSYWF74MxbLqh0Ag5Q-zA_legsFhX1smktEyjy_HIE8zo2CnZj5nV9WnlNJad9F5nCSet7OY8S-5dih8K43KJmuBZz-Zez-hK8pMSLbjX9pRYQg==" title="Formulaire" loading="lazy"></iframe></div></div>
+<div id="gate"><p style="text-align:center;margin:4px 14px 0;font-size:14px;color:var(--doux)">Laisse tes coordonnées, les guides s'ouvrent juste après</p><div class="dsf" id="bf1" data-page="Accueil · guides offerts" data-bouton="J'ouvre mes guides"></div></div>
 <div class="list in" id="gl" hidden>
 <a href="praticiennes/modeles/"><b>Comment trouver tes premières modèles</b><br>Où les trouver, réussir ton premier avant/après.</a>
 <a href="praticiennes/calcul/"><b>Ta formation payée en combien de cures&nbsp;?</b><br>Le calcul de Deborah&nbsp;: choisis ta formule, règle les curseurs.</a>
@@ -74,7 +74,7 @@
 </main>
 <div class="cta"><div class="wrap"><h2>Un soin ou une formation&nbsp;?</h2><p>Réserve ton soin en ligne, ou laisse tes coordonnées pour recevoir le programme de formation.</p>
 <a class="btn" href="https://deborahsliporf94.setmore.com/?utm_source=instagram&amp;utm_medium=lead&amp;utm_campaign=accueil">Réserver un soin</a></div>
-<div class="bfw"><iframe class="bf" id="bf0" src="https://9ccfbb65.sibforms.com/serve/MUIFADVIp8G3PoHO5djQE7HcgI_I-vXe-XgYMrE-30toz749RUPr2JQ52rgungCasQJxpKoG2laABGzddWFdbC6RZYTvRWFKTtkiSYWF74MxbLqh0Ag5Q-zA_legsFhX1smktEyjy_HIE8zo2CnZj5nV9WnlNJad9F5nCSet7OY8S-5dih8K43KJmuBZz-Zez-hK8pMSLbjX9pRYQg==" title="Formulaire" loading="lazy"></iframe></div></div>
+<div class="dsf" id="bf0" data-page="Accueil · programme formation" data-bouton="Je reçois le programme"></div></div>
 <footer><div class="sig">✦</div>Deborah.S · Créteil · Certifiée Qualiopi<br><span class="n-avis">141</span> avis Google</footer>
 <script>
 document.querySelectorAll('[data-open]').forEach(function(a){a.addEventListener('click',function(e){
@@ -82,12 +82,14 @@ document.querySelectorAll('[data-open]').forEach(function(a){a.addEventListener(
  d.scrollIntoView({behavior:'smooth',block:'start'});});});
 if(location.hash){var d=document.getElementById(location.hash.slice(1));if(d&&d.tagName==='DETAILS')d.open=true;}
 </script>
+<script src="formulaire.js?v=1"></script>
 <script>
 (function(){var ok=false;try{ok=localStorage.getItem('ds_guides')==='1'}catch(x){}
 var g=document.getElementById('gate'),l=document.getElementById('gl');
 function open(){try{localStorage.setItem('ds_guides','1')}catch(x){}g.style.display='none';l.hidden=false;if(window.fbq)fbq('track','Lead')}
 if(ok){g.style.display='none';l.hidden=false}
-addEventListener('message',function(e){if(e.data==='brevo-ok'&&e.origin===location.origin)open()});})();
+DSForm(document.getElementById('bf1'),open);
+DSForm(document.getElementById('bf0'),function(){var z=document.getElementById('bf0');z.innerHTML='<p style="text-align:center;font-weight:600">Merci, c\'est bien reçu ! Je te recontacte très vite 🤍</p>';try{localStorage.setItem('ds_guides','1')}catch(x){}if(window.fbq)fbq('track','Lead')});})();
 </script>
 <script src="https://deborahs94.github.io/Leads/avis.js" defer></script>
 </body></html>

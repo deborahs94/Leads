@@ -90,6 +90,7 @@ input{width:100%;box-sizing:border-box;padding:13px 14px;border:1px solid rgba(1
 </main>
 <footer><img class="fl" src="../img/logo-noir-or.png" alt="Deborah S Liporf94"><div class="sig">✦</div>Deborah.S · Créteil<br>Praticienne depuis 2018 · <span class="n-avis">141</span> avis Google</footer>
 
+<script src="../formulaire.js?v=1"></script>
 <script>
 const RS={
 bilan:{t:"Bilan diagnostique",d:"Zones, objectifs, antécédents et mesures, à faire remplir avant la première séance.",u:"https://buy.stripe.com/dRm14n9Yn6Zc9vE9o85kk05",p:"12\u00a0€",i:"../img/mock-bilan.png"},
@@ -126,7 +127,6 @@ document.getElementById('voir').onclick=()=>{
  RES=`Test ${n} sur 10`+(miss.length?` : il manque ${miss.join(', ')}`:'');
  const r=document.getElementById('res');r.style.display='block';r.scrollIntoView({behavior:'smooth'});
  if(window.fbq)fbq('trackCustom','TestTermine',{score:n})};
-const U='https://9ccfbb65.sibforms.com/serve/MUIFADVIp8G3PoHO5djQE7HcgI_I-vXe-XgYMrE-30toz749RUPr2JQ52rgungCasQJxpKoG2laABGzddWFdbC6RZYTvRWFKTtkiSYWF74MxbLqh0Ag5Q-zA_legsFhX1smktEyjy_HIE8zo2CnZj5nV9WnlNJad9F5nCSet7OY8S-5dih8K43KJmuBZz-Zez-hK8pMSLbjX9pRYQg==';
 const f=document.getElementById('f'),er=document.getElementById('er'),b=document.getElementById('b');
 function tel(v){v=v.replace(/[^\d+]/g,'');let cc='+33';
  if(v.startsWith('00'))v='+'+v.slice(2);
@@ -138,7 +138,7 @@ f.onsubmit=async e=>{e.preventDefault();er.style.display='none';
  const [cc,num]=tel(T);
  const d=new URLSearchParams({EMAIL:E,PRENOM:P,SMS__COUNTRY_CODE:cc,SMS:num,PROJET:RES,email_address_check:f.email_address_check.value,locale:'fr'});
  b.disabled=true;b.textContent='Envoi…';
- try{await fetch(U,{method:'POST',mode:'no-cors',body:d});
+ try{await DSEnvoi('Test praticienne',d);
   document.getElementById('pn').textContent=P;
   document.getElementById('wa').href='https://wa.me/33780996061?text='+encodeURIComponent(`Bonjour Deborah, c'est ${P}. J'ai fait le test (${RES.split(' :')[0].replace('Test ','')}) et je voudrais le programme de la formation.`);
   f.style.display='none';document.getElementById('ok').style.display='block';

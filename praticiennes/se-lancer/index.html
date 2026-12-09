@@ -54,7 +54,7 @@
 <div class="gate" id="f">
 <h2>Débloque les <em>4 vidéos suivantes</em></h2>
 <p>Laisse ton prénom, ton e-mail et ton téléphone, les vidéos s'ouvrent juste après</p>
-<iframe id="bf" src="https://9ccfbb65.sibforms.com/serve/MUIFADVIp8G3PoHO5djQE7HcgI_I-vXe-XgYMrE-30toz749RUPr2JQ52rgungCasQJxpKoG2laABGzddWFdbC6RZYTvRWFKTtkiSYWF74MxbLqh0Ag5Q-zA_legsFhX1smktEyjy_HIE8zo2CnZj5nV9WnlNJad9F5nCSet7OY8S-5dih8K43KJmuBZz-Zez-hK8pMSLbjX9pRYQg==" title="Formulaire" style="width:100%;height:900px;border:0;display:block;background:transparent" scrolling="auto"></iframe>
+<div class="dsf" id="bf" data-page="Se lancer · vidéos" data-bouton="Je débloque les vidéos"></div>
 
 </div>
 </main>
@@ -65,10 +65,10 @@
 </div></div>
 <footer><img class="fl" src="../../img/logo-noir-or.png" alt="Deborah S Liporf94" style="height:70px;width:auto;display:block;margin:0 auto 14px"><div class="sig">✦</div>Certifiée Qualiopi<br>Formatrice depuis 2018 · <span class="n-avis">141</span> avis Google</footer>
 <script src="https://deborahs94.github.io/Leads/avis.js" defer></script>
+<script src="../../formulaire.js?v=1"></script>
 <script>
 {
 const T=["Tu as peur de te tromper ?","La question à poser avant de payer","Le piège de la machine","Est-ce que ça vaut le coup ?","Tes premières modèles, et la suite"];
-const U='https://9ccfbb65.sibforms.com/serve/MUIFADVIp8G3PoHO5djQE7HcgI_I-vXe-XgYMrE-30toz749RUPr2JQ52rgungCasQJxpKoG2laABGzddWFdbC6RZYTvRWFKTtkiSYWF74MxbLqh0Ag5Q-zA_legsFhX1smktEyjy_HIE8zo2CnZj5nV9WnlNJad9F5nCSet7OY8S-5dih8K43KJmuBZz-Zez-hK8pMSLbjX9pRYQg==';
 let open=false;try{if(/[?&]test/.test(location.search))localStorage.removeItem('ds_lancer2');open=localStorage.getItem('ds_lancer2')==='1'}catch(x){}
 const v=document.getElementById('v'),list=document.getElementById('list'),f=document.getElementById('f');
 let cur=1;
@@ -77,7 +77,7 @@ const play=n=>{if(n>1&&!open){f.scrollIntoView({behavior:'smooth',block:'center'
 list.addEventListener('click',e=>{const li=e.target.closest('li');if(li)play(+li.dataset.n)});
 v.addEventListener('ended',()=>{if(cur===1&&!open){f.scrollIntoView({behavior:'smooth',block:'center'});return}if(cur<5)play(cur+1);else document.getElementById('appel').scrollIntoView({behavior:'smooth'})});
 const unlock=()=>{open=true;try{localStorage.setItem('ds_lancer2','1')}catch(x){}if(window.fbq)fbq('track','Lead');play(2)};
-addEventListener('message',e=>{if(e.data==='brevo-ok'&&e.origin===location.origin)unlock()});
+DSForm(document.getElementById('bf'),unlock);
 draw();
 }
 </script>
