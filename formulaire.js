@@ -3,13 +3,13 @@
    puis DSForm(element, function(){ ...déblocage... }) */
 (function(){
 var URL='https://formsubmit.co/ajax/deboseb26.ds@gmail.com';
-var css='.dsf{max-width:420px;margin:12px auto 0;text-align:left}.dsf form{display:flex;flex-direction:column;gap:10px}'+
-'.dsf label{font-size:13px;font-weight:600;color:#2a2224;display:flex;flex-direction:column;gap:4px}'+
+var css='.dsf{max-width:420px;margin:14px auto 0;text-align:left}.dsf form{display:flex;flex-direction:column;gap:10px;background:#fffdf9;border:1px solid #e6dcd6;border-radius:16px;padding:18px 16px;box-shadow:0 6px 20px rgba(0,0,0,.08);color:#2a2224}'+
+'.dsf label{font-size:13px;font-weight:600;color:#2a2224!important;letter-spacing:0;text-transform:none;display:flex;flex-direction:column;gap:4px}'+
 '.dsf input,.dsf select{font:inherit;font-size:16px;padding:12px 14px;border:1px solid #d9cfc9;border-radius:10px;background:#fff;color:#2a2224;width:100%;box-sizing:border-box}'+
 '.dsf input:focus,.dsf select:focus{outline:2px solid #6B1526;outline-offset:1px;border-color:#6B1526}'+
-'.dsf button{font:inherit;font-weight:700;font-size:16px;padding:14px;border:0;border-radius:999px;background:#6B1526;color:#fff;cursor:pointer;margin-top:4px}'+
-'.dsf button[disabled]{opacity:.6}.dsf .dsf-n{font-size:11.5px;color:#7a6e70;line-height:1.4;margin:2px 0 0;text-align:center}'+
-'.dsf .dsf-n a{color:inherit;display:inline;padding:0;margin:0;border:0;background:none;box-shadow:none;font-size:inherit;text-decoration:underline}.dsf .dsf-e{color:#a3122a;font-size:13px;text-align:center;margin:0}.dsf .hp{display:none}';
+'.dsf button{font:inherit;font-weight:700;font-size:16px;padding:14px;border:0;border-radius:999px;background:#6B1526!important;color:#fff!important;cursor:pointer;margin-top:4px}'+
+'.dsf button[disabled]{opacity:.6}.dsf .dsf-n{font-size:11.5px;color:#7a6e70!important;line-height:1.4;margin:2px 0 0;text-align:center}'+
+'.dsf .dsf-n a{color:inherit;display:inline;padding:0;margin:0;border:0;background:none;box-shadow:none;font-size:inherit;text-decoration:underline}.dsf .dsf-e{color:#a3122a;font-size:13px;text-align:center;margin:0}.dsf .hp{display:none}.cta>.dsf{margin-left:16px;margin-right:16px}';
 var s=document.createElement('style');s.textContent=css;document.head.appendChild(s);
 window.DSEnvoi=function(page,body){var d={};
  if(body&&body.forEach){body.forEach(function(v,k){d[k]=v})}else{for(var k in body)d[k]=body[k]}
