@@ -12,6 +12,14 @@
 .gbtn{display:none;width:100%;margin-top:12px;padding:18px;border-radius:10px;background:#6B1526;color:#F8F6F1;font:600 15px Montserrat,sans-serif;border:3px solid #C9A45C;animation:gblink 1s ease-in-out infinite;cursor:pointer}.gbtn.show{display:block}
 @keyframes gblink{0%,100%{box-shadow:0 0 0 0 rgba(201,164,92,.9)}50%{box-shadow:0 0 18px 6px rgba(201,164,92,.75);opacity:.85}}</style>
 <script src="/Leads/pixel.js" defer></script>
+<style>
+.deja{display:block;margin:18px 0 10px;padding:22px;background:var(--bordeaux)!important;border:1.5px solid var(--bordeaux)!important;border-radius:16px;text-align:center;text-decoration:none;color:#fff}
+.deja .t{display:block;font-family:'Playfair Display',Georgia,serif;font-size:clamp(22px,6vw,26px);line-height:1.2;color:#fff}
+.deja .s{display:block;margin-top:8px;font-weight:600;color:#f1d9dc;text-decoration:underline;text-underline-offset:4px}
+.fold.vis{border:1.5px solid var(--bordeaux);background:#fff;margin-top:12px}
+.fold.vis>summary .fs{font-family:'Playfair Display',Georgia,serif;font-size:clamp(21px,5.6vw,25px);color:var(--bordeaux);font-weight:500;margin-top:0}
+.fold.vis>summary .sub{display:block;margin-top:4px;font-size:13.5px;color:var(--doux)}
+</style>
 </head>
 <body>
 <div class="cover" role="img" aria-label="Deborah, praticienne et formatrice"></div>
@@ -46,8 +54,8 @@
 <a class="hl" href="praticiennes/se-lancer/"><b>Se lancer sans se tromper</b><br>5 petites vidéos, 2 minutes. Ce qu'on ne te dit jamais avant de payer une formation.</a>
 <a class="hl" href="test/"><b>Ta formation t'a-t-elle vraiment tout appris&nbsp;?</b><br>10 questions, 1 minute. Tu vois ce qu'il te manque, et ce qui t'aide.</a>
 <a class="hl" href="contact/"><b>Reçois le programme et les dates</b><br>Ma formation en privé, les témoignages de mes élèves, les places restantes.</a>
-<p class="note" style="text-align:center;margin:14px 0 4px">Déjà formée ailleurs&nbsp;? <a href="praticiennes/pourquoi-moi/" style="color:var(--bordeaux);font-weight:600">Voici ce que je t'apporte en plus</a></p>
-<details class="fold more"><summary><span class="fs">D'autres guides offerts</span></summary>
+<a class="deja" href="praticiennes/pourquoi-moi/"><span class="t">Déjà formée ailleurs&nbsp;?</span><span class="s">Voici ce que je t'apporte en plus</span></a>
+<details class="fold more vis"><summary><span class="fs">✦ D'autres guides offerts</span><span class="sub">4 guides à ouvrir avec tes coordonnées</span></summary>
 <div id="gate"><p style="text-align:center;margin:4px 14px 0;font-size:14px;color:var(--doux)">Laisse tes coordonnées, les guides s'ouvrent juste après</p><div class="dsf" id="bf1" data-page="Accueil · guides offerts" data-bouton="J'ouvre mes guides"></div></div>
 <div class="list in" id="gl" hidden>
 <a href="praticiennes/modeles/"><b>Comment trouver tes premières modèles</b><br>Où les trouver, réussir ton premier avant/après.</a>
