@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Es-tu prête à acheter ta machine ? Le quiz · Deborah.S">
+<meta property="og:description" content="6 questions pour savoir où tu en es avant d'acheter ta machine.">
+<meta property="og:image" content="https://deborahs94.github.io/Leads/img/partage.jpg">
+<meta property="og:url" content="https://deborahs94.github.io/Leads/quiz-prete/">
+<meta name="twitter:card" content="summary_large_image">
+<title>Es-tu prête à acheter ta machine ? Le quiz · Deborah.S</title>
+<meta name="description" content="6 questions pour savoir où tu en es avant d'acheter ta machine.">
+<link rel="stylesheet" href="../style.css?v=4">
+<script>!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init','359217615347501');fbq('track','PageView');</script>
+<style>
+.q{border-bottom:1px solid rgba(107,21,38,.15);padding:18px 0}
+.q p{margin:0 0 12px;font-weight:500}
+.ch{display:flex;flex-direction:column;gap:8px}
+.ch button{padding:12px 14px;text-align:left;border:1.5px solid #6B1526;background:#fff;color:#6B1526;border-radius:30px;font:600 15px Montserrat,sans-serif;cursor:pointer}
+.ch button.on{background:#6B1526;color:#fff}
+#res{display:none;background:#fff;border:1.5px solid #6B1526;border-radius:12px;padding:22px;margin-top:24px}
+#res ul{padding-left:18px}
+.btn{display:block;text-align:center;background:#6B1526;color:#fff;text-decoration:none;padding:15px;border-radius:30px;font-weight:600;margin-top:14px;border:0;width:100%;font-size:14px;letter-spacing:.06em;cursor:pointer;box-sizing:border-box}
+.btn.alt{background:#fff;color:#6B1526;border:1.5px solid #6B1526}
+.note{font-size:13px;opacity:.75;margin-top:18px}
+form{background:#F8F6F1;border:1px solid rgba(107,21,38,.25);border-radius:12px;padding:18px;margin-top:18px}
+label.l{display:block;font-weight:600;font-size:14px;margin:12px 0 6px}
+input[type=text],input[type=email],input[type=tel]{width:100%;box-sizing:border-box;padding:12px 14px;border:1px solid rgba(107,21,38,.35);border-radius:10px;font:16px Montserrat,sans-serif;background:#fff}
+.hp{position:absolute;left:-9999px}
+.cb{display:flex;gap:10px;align-items:flex-start;font-size:13.5px;margin-top:14px}.cb input{margin-top:4px}
+.err{color:#a0102a;font-size:14px;margin-top:10px;display:none}
+.ok{display:none;margin-top:18px;padding:14px;background:#F8F6F1;border-radius:12px}
+</style>
+<style>footer .fl{height:70px;width:auto;display:block;margin:0 auto 14px}</style>
+<style>.js .rv{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}.js .rv.on{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.js .rv{opacity:1;transform:none;transition:none}}</style>
+<script>document.documentElement.className+=' js'</script>
+<script src="/Leads/pixel.js" defer></script>
+</head>
+<body>
+<div class="cover" role="img" aria-label="Deborah, praticienne et formatrice"></div>
+<div class="cover-txt">
+<div class="k">Le quiz</div>
+<h1>Es-tu prête à acheter <em>ta machine&nbsp;?</em></h1>
+<p>6 questions, 1 minute. Vois les résultats avant d'acheter ta machine.</p>
+</div>
+<main class="wrap">
+<section id="quiz">
+<div class="lab">Réponds simplement</div>
+<h2>Où en es-tu, <em>vraiment&nbsp;?</em></h2>
+<div id="qs"></div>
+<a class="btn" href="#" id="voir">Voir mon résultat</a>
+<p class="err" id="er0"></p>
+<form id="f" style="display:none" novalidate>
+<b>Dernière étape : où t'envoyer ton résultat&nbsp;?</b>
+<label class="l" for="p">Ton prénom</label><input id="p" type="text" autocomplete="given-name">
+<label class="l" for="e">Ton e-mail</label><input id="e" type="email" autocomplete="email">
+<label class="l" for="t">Ton téléphone</label><input id="t" type="tel" autocomplete="tel" placeholder="06 12 34 56 78">
+<input class="hp" name="email_address_check" id="hp" tabindex="-1" autocomplete="off">
+<label class="cb"><input type="checkbox" id="c"><span>J'accepte que Deborah reçoive mes réponses et me recontacte. <a href="../confidentialite/">Confidentialité</a></span></label>
+<button class="btn" id="b" type="submit">Voir mon résultat</button>
+<p class="err" id="er"></p>
+</form>
+<div id="res">
+<h2 style="margin-top:0" id="rt"></h2>
+<p id="rtxt"></p>
+<p id="rpeur"></p>
+<p><b>Vois les résultats avant d'acheter ta machine.</b></p>
+<a class="btn" id="wa" href="https://wa.me/33780996061" target="_blank" rel="noopener">Écris-moi sur WhatsApp</a>
+<p class="note">Ce quiz est un repère, pas un jugement.</p>
+</div>
+</section>
+</main>
+<footer><img class="fl" src="../img/logo-noir-or.png" alt="Deborah S Liporf94"><div class="sig">✦</div>Deborah.S · <span class="n-avis">141</span> avis Google</footer>
+<script src="../formulaire.js?v=1"></script>
+<script>
+const Q=[
+{q:"Ton activité aujourd'hui, et depuis combien de temps ?",o:["Esthétique, depuis moins de 2 ans","Esthétique, depuis plus de 2 ans","Massage ou bien-être, depuis moins de 2 ans","Massage ou bien-être, depuis plus de 2 ans"],p:null},
+{q:"Combien de clientes reçois-tu par semaine ?",o:["Moins de 3","Entre 3 et 10","Plus de 10"],p:[0,1,2]},
+{q:"Tes clientes te demandent-elles déjà des soins minceur ou fermeté ?",o:["Non, pas encore","Parfois","Oui, régulièrement"],p:[0,1,2]},
+{q:"Côté machine, tu en es où ?",o:["Je n'en ai aucune","J'hésite encore","J'en ai déjà une"],p:[2,1,0]},
+{q:"Ta peur n°1 avant d'acheter ?",o:["Me tromper de machine","Ne pas avoir de résultats","Rester seule après l'achat"],p:null},
+{q:"Ton objectif avec une machine ?",o:["Proposer des cures et gagner plus","Autre chose"],p:[2,0]}];
+const R={};const box=document.getElementById('qs');
+Q.forEach((q,i)=>{const d=document.createElement('div');d.className='q';d.innerHTML=`<p>${i+1}. ${q.q}</p><div class="ch">${q.o.map((x,j)=>`<button data-v="${j}">${x}</button>`).join('')}</div>`;
+d.querySelectorAll('button').forEach(b=>b.onclick=()=>{d.querySelectorAll('button').forEach(x=>x.classList.remove('on'));b.classList.add('on');R[i]=+b.dataset.v});box.appendChild(d)});
+let NIV='',RES='';
+document.getElementById('voir').onclick=e=>{e.preventDefault();const er=document.getElementById('er0');
+ if(Object.keys(R).length<Q.length){er.textContent='Réponds aux 6 questions pour voir ton résultat 🙂';er.style.display='block';return}
+ er.style.display='none';
+ let s=0;[1,2,3,5].forEach(i=>{s+=Q[i].p[R[i]]});
+ NIV=s>=6?'Prête':s>=3?'Presque':'Pas encore';
+ if(R[3]===2&&NIV==='Prête')NIV='Presque';
+ RES=`Quiz Prête : ${NIV} (${s}/8) · ${Q.map((q,i)=>q.o[R[i]]).join(' | ')}`;
+ document.getElementById('f').style.display='block';document.getElementById('voir').style.display='none';document.getElementById('f').scrollIntoView({behavior:'smooth'})};
+const T={
+'Prête':["Tu es prête.","Tu as des clientes, des demandes, et tu sais ce que tu veux faire. L'étape suivante, c'est de bien choisir ta machine."],
+'Presque':["Tu es presque prête.","Il te manque encore un ou deux points avant d'acheter. On peut les regarder ensemble."],
+'Pas encore':["Pas encore, et c'est normal.","Mieux vaut bien te préparer que d'acheter trop vite. On peut regarder ce qu'il te faut d'abord."]};
+const P=["Ta peur de te tromper de machine est la plus courante. C'est pour ça qu'il vaut mieux la voir à l'œuvre avant d'acheter.","Tu veux être sûre que ça fonctionne. Regarde de vrais cas avant de décider.","Tu ne veux pas rester seule après l'achat. L'accompagnement compte autant que la machine."];
+const f=document.getElementById('f'),er=document.getElementById('er'),b=document.getElementById('b');
+function tel(v){v=v.replace(/[^\d+]/g,'');let cc='+33';if(v.startsWith('00'))v='+'+v.slice(2);
+ if(v.startsWith('+')){const m=v.match(/^\+(590|594|596|262|269|687|689|352|212|213|216|33|32|41|\d{1,3})(\d+)$/);if(m){cc='+'+m[1];v=m[2]}}return [cc,v.replace(/^0/,'')]}
+function montre(Pn){f.style.display='none';document.getElementById('rt').textContent=T[NIV][0];document.getElementById('rtxt').textContent=T[NIV][1];document.getElementById('rpeur').textContent=P[R[4]];
+ document.getElementById('wa').href='https://wa.me/33780996061?text='+encodeURIComponent(`Bonjour Deborah, j'ai fait le quiz « Es-tu prête à acheter ta machine ? » (résultat : ${NIV}). J'aimerais en savoir plus sur la formation.`);
+ const r=document.getElementById('res');r.style.display='block';r.scrollIntoView({behavior:'smooth'});if(window.fbq)fbq('trackCustom','QuizPreteTermine',{niveau:NIV})}
+f.onsubmit=async e=>{e.preventDefault();er.style.display='none';
+ const Pn=document.getElementById('p').value.trim(),E=document.getElementById('e').value.trim(),Tl=document.getElementById('t').value.trim();
+ if(!Pn||!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(E)||Tl.replace(/\D/g,'').length<9||!document.getElementById('c').checked){er.textContent="Remplis ton prénom, un e-mail et un téléphone valides, et coche la case.";er.style.display='block';return}
+ const [cc,num]=tel(Tl);b.disabled=true;b.textContent='Envoi…';
+ try{await DSEnvoi('Quiz Prête',new URLSearchParams({EMAIL:E,PRENOM:Pn,SMS__COUNTRY_CODE:cc,SMS:num,PROJET:RES,email_address_check:document.getElementById('hp').value,locale:'fr'}));
+  if(window.fbq)fbq('track','Lead');montre(Pn)
+ }catch(x){er.textContent='Petit souci de connexion, réessaie dans un instant.';er.style.display='block';b.disabled=false;b.textContent='Voir mon résultat'}};
+</script>
+</body>
+</html>
