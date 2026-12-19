@@ -11,10 +11,11 @@ var css='.dsf{max-width:420px;margin:14px auto 0;text-align:left}.dsf form{displ
 '.dsf button[disabled]{opacity:.6}.dsf .dsf-n{font-size:11.5px;color:#7a6e70!important;line-height:1.4;margin:2px 0 0;text-align:center}'+
 '.dsf .dsf-n a{color:inherit;display:inline;padding:0;margin:0;border:0;background:none;box-shadow:none;font-size:inherit;text-decoration:underline}.dsf .dsf-e{color:#a3122a;font-size:13px;text-align:center;margin:0}.dsf .hp{display:none}.cta>.dsf{margin-left:16px;margin-right:16px}';
 var s=document.createElement('style');s.textContent=css;document.head.appendChild(s);
+window.DSSource=function(){try{var o=JSON.parse(localStorage.getItem('ds_source')||'{}');return [o.utm_source,o.utm_medium,o.utm_campaign,o.utm_content].filter(Boolean).join(' / ')+(o.entree?' (entrée : '+o.entree+')':'')}catch(x){return ''}};
 window.DSEnvoi=function(page,body){var d={};
  if(body&&body.forEach){body.forEach(function(v,k){d[k]=v})}else{for(var k in body)d[k]=body[k]}
  if(d.email_address_check)return Promise.resolve();delete d.email_address_check;delete d.locale;
- d.page=page;d.adresse=location.href;d._subject='Nouveau contact : '+(d.PRENOM||d.prenom||'')+' ('+page+')';d._template='table';d._captcha='false';
+ d.page=page;d.adresse=location.href;d.source=DSSource();d._subject='Nouveau contact : '+(d.PRENOM||d.prenom||'')+' ('+page+')';d._template='table';d._captcha='false';
  return fetch(URL,{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(d)}).catch(function(){});
 };
 window.DSForm=function(el,onOk){
@@ -33,7 +34,7 @@ window.DSForm=function(el,onOk){
   if(d._honey)return;
   if(!d.prenom||d.telephone.replace(/\D/g,'').length<9||!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(d.email)){er.textContent='Vérifie ton prénom, ton téléphone et ton e-mail 🙂';er.hidden=false;return}
   er.hidden=true;b.disabled=true;b.textContent='Envoi…';
-  d.page=page;d.adresse=location.href;d._subject='Nouveau contact guides : '+d.prenom+' ('+page+')';d._template='table';d._captcha='false';
+  d.page=page;d.adresse=location.href;d.source=DSSource();d._subject='Nouveau contact guides : '+d.prenom+' ('+page+')';d._template='table';d._captcha='false';
   var fini=false,ok=function(){if(fini)return;fini=true;try{localStorage.setItem('ds_contact',JSON.stringify({p:d.prenom,t:Date.now()}))}catch(x){}onOk&&onOk(d)};
   fetch(URL,{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(d)}).then(ok,ok);
   setTimeout(ok,6000);
