@@ -87,13 +87,11 @@ main{padding-bottom:90px}
 <script src="/Leads/pixel.js" defer></script>
 </head>
 <body>
-<div class="bf" id="bf"><b>1 SEULE PLACE</b><small>Présentiel + machine · jusqu'au 31 décembre</small></div>
 <div class="top"></div>
 <div class="ht">
 <div class="k">Formation lipocavitation et radiofréquence</div>
 <h1>Une journée avec moi, <em>et tu sais vraiment faire.</em></h1>
 <div class="stars"><b>★★★★★</b> <span class="n-avis">144</span> avis Google · Certifiée Qualiopi · Formatrice depuis 2018</div>
-<div class="offre" id="offre">Dernière place en présentiel · jusqu'au 31 décembre</div>
 <a class="go" href="#go">Recevoir le programme et les dates</a>
 </div>
 
@@ -152,7 +150,7 @@ main{padding-bottom:90px}
 <section id="offres">
 <div class="lab">Choisis ta formule</div>
 <h2>Deux façons de <em>te former.</em></h2>
-<details class="q of2"><summary><span class="tag">1 place</span><b>Présentiel + machine</b></summary><p><strong>1 590 € au lieu de 2 500 €</strong>, jusqu'au 31 décembre 2026, pour 1 personne uniquement. Ta machine est incluse.</p></details>
+<details class="q of2"><summary><b>Présentiel + machine</b></summary><p><strong>2 500 €</strong>. Ta machine est incluse.</p></details>
 <details class="q of2" id="bfcard"><summary><b>E-learning + visio privée</b></summary><p><strong>590 €</strong>. Une formation en visio privée avec moi, avec en plus l'e-learning et le manuel de sculpture corporelle. Le même programme qu'en présentiel, à distance. La machine s'achète à part.</p></details>
 <p class="note">Les deux formules couvrent les 4 techniques&nbsp;: lipocavitation, radiofréquence, vacuum, lipolaser.</p>
 <figure class="v1"><video src="../img/temoignages/eleve5.mp4" poster="../img/temoignages/eleve5.jpg" controls preload="none" playsinline></video><figcaption><b>Cynthia</b>, « un petit comité, très convivial »</figcaption></figure>
@@ -188,7 +186,7 @@ main{padding-bottom:90px}
 <select id="j" name="PROJET" required>
 <option value="">Choisis…</option>
 <option>Je veux la formation en visio privée</option>
-<option>Je veux le présentiel, dernière place</option>
+<option>Je veux le présentiel</option>
 <option>Je veux me lancer</option>
 <option>Je suis déjà formée ailleurs</option>
 <option>J'ai déjà une machine</option>
@@ -212,7 +210,6 @@ main{padding-bottom:90px}
 <script src="../formulaire.js?v=1"></script>
 <script>
 const now=new Date();
-if(now>=new Date('2027-01-01')){document.getElementById('offre').style.display='none';document.getElementById('offres').style.display='none'}
 const st=document.getElementById('st'),go=document.getElementById('go');
 addEventListener('scroll',()=>{const r=go.getBoundingClientRect();st.style.display=(scrollY>500&&r.top>innerHeight)?'block':'none'},{passive:true});
 const f=document.getElementById('f'),er=document.getElementById('er'),b=document.getElementById('b');
